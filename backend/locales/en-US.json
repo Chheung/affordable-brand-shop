@@ -1,0 +1,78 @@
+{
+  "exception": {
+    "internal_server_error": "Something went wrong on our side. Please try again.",
+    "unauthorized": "Please sign in to continue.",
+    "forbidden": "You don't have permission to do that.",
+    "not_found": "We couldn't find what you're looking for.",
+    "bad_request": "Please check your details and try again.",
+    "unprocessable_entity": "Unprocessable entity",
+    "too_many_requests": "Too many attempts. Please wait a minute and try again.",
+    "duplicate": "That value is already in use.",
+    "invalid_reference": "A linked record no longer exists.",
+    "constraint_violation": "That value isn't allowed."
+  },
+  "auth": {
+    "invalid_credentials": "Incorrect email/username or password.",
+    "email_taken": "An account with this email already exists.",
+    "wrong_password": "Your current password is incorrect."
+  },
+  "admin": {
+    "username_taken": "That username is already taken.",
+    "cannot_demote_self": "You can't deactivate or demote your own account.",
+    "cannot_delete_self": "You can't delete your own account."
+  },
+  "catalog": {
+    "invalid_slug": "Slug must contain letters or numbers."
+  },
+  "product": {
+    "not_found": "This product is no longer available.",
+    "compare_price_invalid": "Compare-at price must be higher than the selling price.",
+    "duplicate_variant": "Each size/variant name must be unique.",
+    "duplicate_sku": "Each SKU must be unique.",
+    "sku_taken": "SKU {{sku}} is already used by another product.",
+    "invalid_variant": "One of the variants doesn't belong to this product."
+  },
+  "coupon": {
+    "invalid": "This promo code isn't valid.",
+    "not_started": "This promo code isn't active yet.",
+    "expired": "This promo code has expired.",
+    "used_up": "This promo code has reached its usage limit.",
+    "min_subtotal": "Spend at least ${{amount}} to use this code.",
+    "code_taken": "A coupon with this code already exists.",
+    "percent_too_high": "Percentage discount can't exceed 100.",
+    "invalid_period": "End date must be after start date."
+  },
+  "order": {
+    "not_found": "We couldn't find an order with those details.",
+    "out_of_stock": "Some items in your bag are no longer available in that quantity.",
+    "max_qty": "You can buy up to {{max}} of each item.",
+    "invalid_transition": "Can't change order from {{from}} to {{to}}.",
+    "code_generation_failed": "Please try placing your order again."
+  },
+  "upload": {
+    "no_file": "Please choose an image to upload.",
+    "invalid_image": "That file isn't a supported image.",
+    "limit_file_size": "Image must be smaller than 8 MB.",
+    "limit_unexpected_file": "Unexpected upload field."
+  },
+  "validation": {
+    "is_not_empty": "{{attribute}} is required",
+    "is_string": "{{attribute}} must be text",
+    "is_number": "{{attribute}} must be a number",
+    "is_int": "{{attribute}} must be a whole number",
+    "is_email": "Enter a valid email address",
+    "is_boolean": "{{attribute}} must be true or false",
+    "is_date_string": "{{attribute}} must be a valid date",
+    "is_in": "{{attribute}} has an invalid value",
+    "is_array": "{{attribute}} must be a list",
+    "array_min_size": "{{attribute}} needs at least {{constraints.0}} item(s)",
+    "array_max_size": "{{attribute}} can have at most {{constraints.0}} item(s)",
+    "min": "{{attribute}} must be at least {{constraints.0}}",
+    "max": "{{attribute}} must be at most {{constraints.0}}",
+    "min_length": "{{attribute}} must be at least {{constraints.0}} characters",
+    "max_length": "{{attribute}} must be at most {{constraints.0}} characters",
+    "matches": "{{attribute}} format is invalid",
+    "nested_validation": "{{attribute}} is invalid",
+    "whitelist_validation": "{{attribute}} is not allowed"
+  }
+}
